@@ -1,5 +1,5 @@
 # text2Slide
-O Link2Slide é uma forma simplificada de criar slides mais simples. Essa ferramenta propõe um jeito rápido, de transformar um texto muito grande de conteúdo em um slide, com apenas estes textos.
+O Text2Slide é uma forma simplificada de criar slides mais simples. Essa ferramenta propõe um jeito rápido, de transformar um texto muito grande de conteúdo em um slide, com apenas estes textos.
 ## O problema
 É muito comum em alguns eventos ser usado slides para mostrar como vai ser recitado uma frase, ou o que está sendo falado pelo mestre da cerimonia. Porém fazer esses slides demanda muito tempo com tarefas repetitivas(Colocar o text-area, colocar o texto, centralizar), e isso é para cada slide que você precisar colocar.
 ## A solução
